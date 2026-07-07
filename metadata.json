@@ -1,0 +1,6 @@
+{
+  "name": "원클릭 부동산",
+  "description": "입력한 주소 하나로 KB시세, 네이버 부동산, 카카오맵을 한 번에 열어보고, AI가 해당 지역의 부동산 가치와 핵심 정보를 요약 브리핑해 주는 지능형 원클릭 부동산 분석 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

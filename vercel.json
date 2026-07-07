@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/search-complexes", "destination": "/api/search-complexes.ts" },
+    { "source": "/api/analyze", "destination": "/api/analyze.ts" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
